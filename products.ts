@@ -1,4 +1,10 @@
-const products = [
+export type TProduct = {
+  name: string;
+  price: string;
+  preOrder: string;
+};
+
+const products: TProduct[] = [
   {
     name: 'fanny pack',
     price: '30',
